@@ -4,7 +4,7 @@
 
 `Driver
 ----
-* ** DriverId** PK int
+* **DriverId** PK int
 * **DriverIdentity** string
 * **Name** string
 * **OnLine** bool
