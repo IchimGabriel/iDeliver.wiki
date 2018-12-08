@@ -4,7 +4,7 @@
 
 `Driver
 ----
-*** DriverId** PK int
+* ** DriverId** PK int
 * **DriverIdentity** string
 * **Name** string
 * **OnLine** bool
@@ -12,19 +12,19 @@
 
 Order
 ----
-* OrderId PK int
-* TimeStamp datetime
-* Total decimal
-* Commossion decimal
-* IsDelivered bool
-* DriverIdentity string
-* ShopIdentity string
-* DriverId int FK >- Driver.DriverId
-* ShopId int FK >- Shop.ShopId
+* **OrderId** PK int
+* **TimeStamp** datetime
+* **Total** decimal
+* **Commossion** decimal
+* **IsDelivered** bool
+* **DriverIdentity** string
+* **ShopIdentity** string
+* **DriverId** int FK >- Driver.DriverId
+* **ShopId** int FK >- Shop.ShopId
 
 Shop
 ----
-* ShopId PK int
-* ShopIdentity string 
-* Name string
-* Open bool`
+* **ShopId** PK int
+* **ShopIdentity** string 
+* **Name** string
+* **Open** bool`
