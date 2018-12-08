@@ -1,7 +1,7 @@
 ## Data Base Design and Documentation
 
 ![](https://github.com/IchimGabriel/iDeliver/blob/master/iDeliverDemo/iDeliver/Content/Images/db_schema.png)
-
+* In table above is missing Address field, which is a string
 `Driver
 ----
 * **DriverId** PK int
