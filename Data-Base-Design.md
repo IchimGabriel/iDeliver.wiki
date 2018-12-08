@@ -4,11 +4,11 @@
 
 `Driver
 ----
-* DriverId PK int
-* DriverIdentity string
-* Name string
-* OnLine bool
-* OnDelivery bool 
+*** DriverId** PK int
+* **DriverIdentity** string
+* **Name** string
+* **OnLine** bool
+* **OnDelivery** bool 
 
 Order
 ----
