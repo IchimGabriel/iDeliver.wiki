@@ -14,6 +14,7 @@ Order
 ----
 * **OrderId** PK int
 * **TimeStamp** datetime
+* **Address** string
 * **Total** decimal
 * **Commossion** decimal
 * **IsDelivered** bool
