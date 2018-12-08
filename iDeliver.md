@@ -13,9 +13,22 @@ The service needs to maintain the following data for a client:
 7. On Delivery 
 
  ### Order 
-1.Time Stamp 2. Address  3. Total 4. Commission 5.Is Delivered 
+1. Time Stamp 
+2. Address  
+3. Total 
+4. Commission 
+5. Is Delivered 
   
-The application should provide the following operations on request:  
-1. Add a client – Shop / Driver 2. Choose application user status Online / Offline / Open 3. Add Orders – Shops only 4. Find a way to see Orders moving to clients - Shops.  5. Statistics for Shop - Total Sum for Orders, Number of Orders, Commission to be paid 6. Drivers can choose orders (Online / Offline).  7. Change order status to On Delivery (add identification and change status to Order) 8. Order Delivered 9. Statistics for Driver – Total Sum for Order delivered, Commission  
+The application should provide the following operations on request:
+  
+1. Add a client – Shop / Driver 
+2. Choose application user status Online / Offline / Open 
+3. Add Orders – Shops only 
+4. Find a way to see Orders moving to clients - Shops.  
+5. Statistics for Shop - Total Sum for Orders, Number of Orders, Commission to be paid 
+6. Drivers can choose orders (Online / Offline).  
+7. Change order status to On Delivery (add identification and change status to Order) 
+8. Order Delivered 
+9. Statistics for Driver – Total Sum for Order delivered, Commission  
  
 Expose part of the Web API to be use by/in different applications.
