@@ -1,3 +1,30 @@
 ## Data Base Design and Documentation
 
-[database code] insert here
+![](https://github.com/IchimGabriel/iDeliver/blob/master/iDeliverDemo/iDeliver/Content/Images/db_schema.png)
+
+`Driver
+-
+DriverId PK int
+DriverIdentity string
+Name string
+OnLine bool
+OnDelivery bool 
+
+Order
+-
+OrderId PK int
+TimeStamp datetime
+Total decimal
+Commossion decimal
+IsDelivered bool
+DriverIdentity string
+ShopIdentity string
+DriverId int FK >- Driver.DriverId
+ShopId int FK >- Shop.ShopId
+
+Shop
+----
+ShopId PK int
+ShopIdentity string 
+Name string
+Open bool`
