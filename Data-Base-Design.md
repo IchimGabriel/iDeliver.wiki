@@ -1,7 +1,7 @@
 ## Data Base Design and Documentation
 
 ![](https://github.com/IchimGabriel/iDeliver/blob/master/iDeliverDemo/iDeliver/Content/Images/DBSchema.png)
-* In table **Order** is missing **Address** string
+
 
 `Driver
 ----
